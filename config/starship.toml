@@ -1,5 +1,7 @@
 # Powerline style with Nord color palette
-
+# this is not made by me i just edited to my liking
+#     joshuai96 made it
+# github repo: https://github.com/joshuai96/starship-powerline-nord
 format = """
 [](nord0)\
 $username\
@@ -173,9 +175,9 @@ format = '[ $symbol ($version) ]($style)'
 [status]
 format = '[ $symbol ]($style)'
 style = "bold"
-symbol = '[](fg:nord11)'
+symbol = '[➜](fg:nord11)'
 success_symbol = '[➜](fg:nord14)'
-not_executable_symbol = '[🛇](fg:nord11)'
+not_executable_symbol = '[➜](fg:nord11)'
 not_found_symbol = '[󰍉](fg:nord11)'
 sigint_symbol = '[](fg:nord13)'
 signal_symbol = '[](fg:nord11)'

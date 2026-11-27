@@ -1,6 +1,5 @@
 #!/bin/bash
-picom &
-dunst &
-light-locker &
+feh --bg-fill ~/.local/share/light-images/wallpapers/Nord-Forest-8k.png
+dex-autostart --autostart &
+/usr/libexec/xdg-desktop-portal -rv &
 xsettingsd -c ~/.config/X11/xsettingsd.conf &
-feh --bg-fill ~/.local/share/light-images/wallpapers/milky-way-nord.jpg

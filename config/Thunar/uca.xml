@@ -18,7 +18,7 @@
 	<submenu></submenu>
 	<unique-id>1793488520881130-1</unique-id>
 	<command>./%n</command>
-	<description>runs scripts</description>
+	<description>Runs scripts (need GUI Polkit for root permission or other)</description>
 	<range>*</range>
 	<patterns>*</patterns>
 	<text-files/>

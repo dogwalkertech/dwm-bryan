@@ -1,14 +1,14 @@
-@theme "~/.config/rofi/nord.rasi"
+@theme "~/.config/rofi/style/style1.rasi"
 configuration {
-	font: "MesloLGS Nerd Font Mono 12";
+	font: "MesloLGS Nerd Font Mono 10";
 	show-icons: true;
 	icon-theme: "Papirus-Dark";
 	disable-history: false;
         line-margin: 5;
         display-ssh:    "";
         display-run:    "";
-        display-drun:   "";
-        display-window: "";
+        display-drun:   "Launch: ";
+        display-window: "Focus: ";
         display-combi:  "";
   timeout {
       action: "kb-cancel";
